@@ -3,8 +3,8 @@
 最新版本下载地址(更新版本会使用同样的下载地址)。 请大家收藏本页，方便以后更新。
 Please bookmark the webpage so you could download latest versions in the future.
 
-若无法使用，请看[蓝灯常见问题解决办法](https://github.com/getlantern/forum/issues/1902)
-If you have a problem when using Lantern, please refer to Q&A (https://github.com/getlantern/forum/issues/1902)
+若无法使用，请看[蓝灯常见问题解决办法](https://github.com/getlantern/forum/wiki/FAQ)
+If you have a problem when using Lantern, please refer to Q&A (https://github.com/getlantern/forum/wiki/FAQ)
 
 [Windows 版本(要求XP SP3以上) Windows Version (XP SP3 and above) ](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.exe)      [备用地址Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.exe)  
 
@@ -18,7 +18,7 @@ If you have a problem when using Lantern, please refer to Q&A (https://github.co
 [Ubuntu 14.04 64位](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-64-bit.deb)
 
 
-镜像网址下载Mirror Download
+镜像网址下载 Mirror Download
 https://s3.amazonaws.com/urtuz53txrmk9/index.html
 
 如果不确认蓝灯安装文件是否为官方，请检查双击打开的对话框。如下图所示发行商为Brave New Software Project, Inc的就是官方版本。如果没有如下图所示的发行商，请勿安装。
