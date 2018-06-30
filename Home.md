@@ -4,7 +4,7 @@
 Bookmark this page to download the latest versions in the future.
 
 若无法使用，请看[蓝灯常见问题解决办法](https://github.com/getlantern/forum/wiki/FAQ)
-If you have a problem when using Lantern, please refer to [Q&A]https://github.com/getlantern/forum/wiki/FAQ)
+If you have a problem when using Lantern, please refer to [Q&A](https://github.com/getlantern/forum/wiki/FAQ)
 
 [Windows 版本(要求XP SP3以上) Windows Version (XP SP3 and above) ](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.exe)      [备用地址Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.exe)  
 
