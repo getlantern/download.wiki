@@ -37,7 +37,6 @@ Mac系统，请打开Safari-偏好设置-高级-更改设置（“代理”旁�
 这种可能是chrome的代理被其他软件接管了，请到chrome://net-internals/#proxy 验证如下设置是否和lantern设置>高级设置里的一致。如果不一样，请检查软件或chrome的代理插件并修复。
 Proxy server for HTTP: 
 Proxy server for HTTPS:  
-Source: SYSTEM
 
 如firefox不能用：
 到设置里把代理改为“使用系统代理”
