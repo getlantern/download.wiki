@@ -10,7 +10,7 @@ If you have a problem when using Lantern, please refer to [Q&A](https://github.c
 
 [安卓版(要求4.1以上) Android(ver4.1 and above](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.apk)               [备用地址 Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.apk) [Google Play 下载 Download](https://play.google.com/store/apps/details?id=org.getlantern.lantern)  
 
-**蓝灯iOS版本将在2019年发布** iOS版本开发完毕会在论坛上通知
+**蓝灯iOS版本将在2019年发布** 
 
 [macOS (10.7及以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.dmg)              [备用地址 Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.dmg) 
 
