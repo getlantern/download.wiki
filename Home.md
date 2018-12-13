@@ -17,10 +17,6 @@ If you have a problem when using Lantern, please refer to [Q&A](https://github.c
 [Ubuntu 14.04 32位](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-32-bit.deb)
 [Ubuntu 14.04 64位](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-64-bit.deb)
 
-
-镜像网址下载 Mirror Download
-https://s3.amazonaws.com/urtuz53txrmk9/index.html
-
 如果不确认蓝灯安装文件是否为官方，请检查双击打开的对话框。如下图所示发行商为Brave New Software Project, Inc的就是官方版本。如果没有如下图所示的发行商，请勿安装。
 
 Lantern is developed by Brave New Software Project, Inc. Please verify before installation in case of any malware or fake Lantern.
