@@ -6,13 +6,14 @@ Bookmark this page to download the latest versions in the future.
 若无法使用，请看[蓝灯常见问题解决办法](https://github.com/getlantern/forum/wiki/FAQ)
 If you have a problem when using Lantern, please refer to [Q&A](https://github.com/getlantern/forum/wiki/FAQ)
 
-[Windows 版本(要求XP SP3以上) Windows Version (XP SP3 and above) ](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.exe)      [备用地址Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.exe)  
+[Windows 版本(要求XP SP3以上) Windows Version (7 and above) ](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.exe)
+[备用地址Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.exe)  
 
 [安卓版(要求4.1以上) Android(ver4.1 and above](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.apk)               [备用地址 Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.apk) [Google Play 下载 Download](https://play.google.com/store/apps/details?id=org.getlantern.lantern)  
 
 **蓝灯iOS版本将在2019年发布** 
 
-[macOS (10.7及以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.dmg)              [备用地址 Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.dmg) 
+[macOS (10.10及以上)](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer.dmg)              [备用地址 Alternative address](https://s3.amazonaws.com/lantern/lantern-installer.dmg) 
 
 [Ubuntu 14.04 32位](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-32-bit.deb)
 [Ubuntu 14.04 64位](https://raw.githubusercontent.com/getlantern/lantern-binaries/master/lantern-installer-64-bit.deb)
